@@ -11,4 +11,4 @@
 5. Copy `01_sigpatches.rpx` to `/wiiu/environments/tiramisu/modules/setup`
 6. Eject your SD Card
 
-Continue to [Browser Exploit]()
+Continue to [Browser Exploit](https://github.com/HyperHaxStudios/HypBrew/wiki/Browser-Exploit)
