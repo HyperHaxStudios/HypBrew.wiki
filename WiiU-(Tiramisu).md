@@ -2,6 +2,8 @@
 * SD Card
 * PC (Obviously)
 * WiiU (Also Obvious)
+
+# SD Preparation
 1. Download Tiramisu from [here](https://tiramisu.foryour.cafe/)
 2. Download Sigpatches Module from [here](https://github.com/marco-calautti/SigpatchesModuleWiiU/releases/latest)
 3. Insert SD Card to PC
