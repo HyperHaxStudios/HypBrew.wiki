@@ -4,7 +4,7 @@ In this wiki are Homebrew tutorials on different consoles.
 
 Bellow, select your console and follow the steps on its corresponding page to install homebrew.
 
-# [WiiU (Tiramisu)]()
+# [WiiU (Tiramisu)](https://github.com/HyperHaxStudios/HypBrew/wiki/WiiU-(Tiramisu))
 
 # [3DS (Seedminer)]()
 
