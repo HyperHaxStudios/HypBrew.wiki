@@ -21,4 +21,4 @@ Your NAND Backup is unique to your system. Backups from other consoles won't wor
 
 *If PayloadLoader is already installed into Health and Safety Information app and console is already autobooting it, you do not need to continue following the guide.
 
-Continue to [Installing the PayloadLoader]()
+Continue to [Installing the PayloadLoader](https://github.com/HyperHaxStudios/HypBrew/wiki/Installing-the-PayloadLoader)
